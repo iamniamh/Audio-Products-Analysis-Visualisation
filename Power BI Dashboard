@@ -1,6 +1,6 @@
+# Dashboard Demonstration
 A one-page dashboard that showcases various information and can be filtered by year or filtered by product. 
 
 The dashboard also has a tooltip containing key information about each product that appears when you hover over that product's selector button.
 
-(Audio Products Dashboard)[https://github.com/iamniamh/Audio-Products-Analysis-Visualisation/blob/8e461efcf8d474b731496470780c8d88f58046b2/audioproductsdashboard.gif]
-
+![](https://github.com/iamniamh/Audio-Products-Analysis-Visualisation/blob/main/audioproductsdashboard.gif)
